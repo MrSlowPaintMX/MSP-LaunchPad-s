@@ -1,0 +1,45 @@
+name: MSP-LaunchPads
+version: '1.0.2'
+main: com.mrslowpaint.launchpads.MSPLaunchPadsPlugin
+api-version: '1.21'
+author: MrSlowPaint
+description: Configurable launch pads for Paper and Spigot servers.
+
+commands:
+  msplaunchpads:
+    description: Create and manage launch pads.
+    usage: /<command> <create|remove|setpower|setdirection|setcooldown|enable|disable|test|info|list|reload>
+    aliases: [launchpad, launchpads, mspad]
+
+permissions:
+  msplaunchpads.use:
+    description: Allows players to activate launch pads.
+    default: true
+  msplaunchpads.admin:
+    description: Grants every MSP-LaunchPads administrative permission.
+    default: op
+    children:
+      msplaunchpads.admin.create: true
+      msplaunchpads.admin.remove: true
+      msplaunchpads.admin.edit: true
+      msplaunchpads.admin.test: true
+      msplaunchpads.admin.list: true
+      msplaunchpads.admin.reload: true
+  msplaunchpads.admin.create:
+    description: Allows launch pad creation.
+    default: op
+  msplaunchpads.admin.remove:
+    description: Allows launch pad removal.
+    default: op
+  msplaunchpads.admin.edit:
+    description: Allows launch pad settings to be edited.
+    default: op
+  msplaunchpads.admin.test:
+    description: Allows launch pads to be tested by command.
+    default: op
+  msplaunchpads.admin.list:
+    description: Allows launch pads to be listed and inspected.
+    default: op
+  msplaunchpads.admin.reload:
+    description: Allows configuration and pad data to be reloaded.
+    default: op

@@ -1,0 +1,49 @@
+# MSP-LaunchPads by MrSlowPaint
+language-file: messages.yml
+
+launch:
+  require-permission: true
+  default-horizontal-power: 2.2
+  default-vertical-power: 1.05
+  default-cooldown-seconds: 2.5
+  ignored-game-modes:
+    - SPECTATOR
+
+creation:
+  # Players create a pad from the block directly beneath their feet.
+  allowed-materials:
+    - LIGHT_WEIGHTED_PRESSURE_PLATE
+    - HEAVY_WEIGHTED_PRESSURE_PLATE
+    - STONE_PRESSURE_PLATE
+    - POLISHED_BLACKSTONE_PRESSURE_PLATE
+    - OAK_PRESSURE_PLATE
+    - SPRUCE_PRESSURE_PLATE
+    - BIRCH_PRESSURE_PLATE
+    - JUNGLE_PRESSURE_PLATE
+    - ACACIA_PRESSURE_PLATE
+    - DARK_OAK_PRESSURE_PLATE
+    - MANGROVE_PRESSURE_PLATE
+    - CHERRY_PRESSURE_PLATE
+    - BAMBOO_PRESSURE_PLATE
+    - CRIMSON_PRESSURE_PLATE
+    - WARPED_PRESSURE_PLATE
+
+protection:
+  # Registered pad blocks cannot be broken, moved by pistons or destroyed by explosions.
+  protect-pad-blocks: true
+
+effects:
+  particles:
+    enabled: true
+    type: CLOUD
+    count: 20
+    offset: 0.35
+    extra: 0.03
+  sound:
+    enabled: true
+    type: ENTITY_BREEZE_WIND_BURST
+    volume: 1.0
+    pitch: 1.1
+  action-bar:
+    enabled: true
+    message: '&b&lLAUNCH!'
